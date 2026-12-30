@@ -1,0 +1,23 @@
+{
+  "name": "timelygp/timelygp-agent-friendly",
+  "description": "TimelyGP Agent Friendly – AI readiness and agent-ready SEO audit for WordPress & WooCommerce",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "TimelygpAgentFriendly\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "TimelygpAgentFriendly\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "lint": "php bin/lint-php.php",
+    "test": "php bin/run-tests.php"
+  }
+}

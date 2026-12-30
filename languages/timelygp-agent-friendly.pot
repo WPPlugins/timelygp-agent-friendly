@@ -1,0 +1,783 @@
+# Copyright (C) 2026 Timely Growth Partner
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: TimelyGP Agent Friendly 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/timelygp-agent-friendly/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-24T04:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: TimelyGP Agent Friendly POT Extractor\n"
+"X-Domain: timelygp-agent-friendly\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/Admin/ConflictGuard.php:47
+msgid "A physical robots.txt file exists in your WordPress root. WordPress cannot run its virtual robots_txt filter until you copy rules manually or remove the static file."
+msgstr ""
+
+#. translators: %s: WordPress installation subdirectory path.
+#: src/Admin/ConflictGuard.php:57
+#, php-format
+msgid "WordPress is installed in a subdirectory (%s). Per RFC 9309, crawlers read /robots.txt at the domain root, where WordPress disables virtual robots.txt rewrites. Copy the previewed rules into your root /robots.txt."
+msgstr ""
+
+#. translators: %s: name of the plugin or physical file serving /llms.txt.
+#: src/Admin/ConflictGuard.php:69
+#, php-format
+msgid "/llms.txt is already provided by %s. TimelyGP Agent Friendly leaves it untouched and audits it directly."
+msgstr ""
+
+#: src/Admin/ConflictGuard.php:79
+msgid "Cloudflare detected. For Markdown delivery, prefer Cloudflare's edge \"Markdown for Agents\" feature rather than PHP routes, and align your Content-Signal header with your bot policy."
+msgstr ""
+
+#. translators: %s: comma-separated list of detected page builders.
+#: src/Admin/ConflictGuard.php:89
+#, php-format
+msgid "Page builder (%s) detected. Some builder layouts store content in post meta; verify raw SSR HTML readability in Audit."
+msgstr ""
+
+#: src/Admin/Menu.php:35
+msgid "TimelyGP Agent Friendly â€“ AI Agent Readiness"
+msgstr ""
+
+#: src/Admin/Menu.php:36
+#: build/index.js:713
+msgid "TimelyGP Agent Friendly"
+msgstr ""
+
+#: src/Admin/Menu.php:46
+#: build/index.js:724
+msgid "Dashboard & Quick Fixes"
+msgstr ""
+
+#: src/Admin/Menu.php:47
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/Menu.php:55
+#: build/index.js:732
+msgid "Audit & Page Scanner"
+msgstr ""
+
+#: src/Admin/Menu.php:56
+msgid "Audit Scanner"
+msgstr ""
+
+#: src/Admin/Menu.php:128
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: src/Admin/Menu.php:131
+msgid "Loading TimelyGP Agent Friendlyâ€¦"
+msgstr ""
+
+#: src/Audit/Checks/AccessibleControlsCheck.php:25
+msgid "Static Accessible Names on Links, Buttons & Inputs"
+msgstr ""
+
+#: src/Audit/Checks/DeclaredMcpCheck.php:25
+msgid "Declared Action Endpoint (MCP or OpenAPI/CLI)"
+msgstr ""
+
+#: src/Audit/Checks/HeadingStructureCheck.php:22
+msgid "Clean Heading Outline & Semantic Landmarks"
+msgstr ""
+
+#: src/Audit/Checks/HtmlNoJsCheck.php:28
+msgid "Server-Rendered HTML Without JavaScript"
+msgstr ""
+
+#: src/Audit/Checks/IdentityCheck.php:25
+msgid "Consistent Organization / Business Identity"
+msgstr ""
+
+#: src/Audit/Checks/IndexabilityCheck.php:24
+msgid "Indexability, HTTPS & Canonical Hygiene"
+msgstr ""
+
+#: src/Audit/Checks/JsonLdCheck.php:24
+msgid "Valid Non-Duplicate JSON-LD Structured Data"
+msgstr ""
+
+#: src/Audit/Checks/LabClsCheck.php:24
+msgid "Layout Stability (Lab CLS <= 0.1)"
+msgstr ""
+
+#: src/Audit/Checks/LlmsTxtCheck.php:26
+msgid "/llms.txt Presence & Format"
+msgstr ""
+
+#: src/Audit/Checks/PricingPlainTextCheck.php:22
+msgid "Plain-HTML SaaS/Service Pricing"
+msgstr ""
+
+#: src/Audit/Checks/RobotsCheck.php:27
+msgid "AI Crawler Access (robots.txt)"
+msgstr ""
+
+#: src/Audit/Checks/SitemapCheck.php:21
+msgid "XML Sitemap Reachability & Discovery"
+msgstr ""
+
+#: src/Audit/Checks/StatusCodeCheck.php:21
+msgid "True HTTP 404 Status (No Soft-404)"
+msgstr ""
+
+#: src/Audit/Checks/TrustPagesCheck.php:21
+msgid "Discoverable About, Contact & Privacy Pages"
+msgstr ""
+
+#: src/Audit/Checks/WooCheckoutAccessCheck.php:21
+msgid "Guest Checkout & Cart/Checkout Accessibility"
+msgstr ""
+
+#: src/Audit/Checks/WooProductSchemaCheck.php:25
+msgid "WooCommerce Product & Offer Schema Parity"
+msgstr ""
+
+#: src/Audit/Checks/WooShippingReturnsCheck.php:21
+msgid "Published Shipping & Returns Policy"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:32
+msgid "This is TimelyGP Agent Friendly's own technical checklist â€” not a Google or AI platform ranking."
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:47
+msgid "Find"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:48
+msgid "Read"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:49
+msgid "Act"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:50
+msgid "Pay"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:149
+msgid "Limited by your own policy choice â€” score is not comparable across sites."
+msgstr ""
+
+#. translators: 1: number of measured checks, 2: number of applicable checks.
+#: src/Audit/ScoreCalculator.php:174
+#, php-format
+msgid "Based on %1$d of %2$d applicable checks"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:208
+msgid "WebMCP (document.modelContext)"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:209
+#: src/Audit/ScoreCalculator.php:215
+#: src/Audit/ScoreCalculator.php:221
+msgid "Emerging Â· Unscored"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:210
+msgid "W3C Community Group draft (Chrome origin trial; opposed by WebKit). Tracked informatively without affecting your score."
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:214
+msgid "ARD (/.well-known/ai-catalog.json)"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:216
+msgid "Optional AgentReady MAY discovery manifest. Unscored so sites are never penalized for omitting draft files."
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:220
+msgid "Agentic Commerce Protocols (ACP / x402 / UCP)"
+msgstr ""
+
+#: src/Audit/ScoreCalculator.php:222
+msgid "Early commerce protocols with low ecosystem adoption. Listed for awareness with zero score weight."
+msgstr ""
+
+#. translators: %s: transport error reason.
+#: src/Modules/RobotsManager.php:215
+#, php-format
+msgid "Could not fetch live /robots.txt from this server (%s)."
+msgstr ""
+
+#: src/Modules/RobotsManager.php:216
+msgid "unreachable"
+msgstr ""
+
+#: src/Modules/RobotsManager.php:223
+msgid "Verified: TimelyGP Agent Friendly bot policy block is active in live root /robots.txt."
+msgstr ""
+
+#. translators: %s: WordPress installation subdirectory path.
+#: src/Modules/RobotsManager.php:228
+#, php-format
+msgid "WordPress is in subdirectory %s (the WP robots_txt filter is active on ?robots=1, but RFC 9309 crawlers read domain-root /robots.txt). Copy the previewed block into your domain-root /robots.txt."
+msgstr ""
+
+#. translators: %s: WordPress installation subdirectory path.
+#: src/Modules/RobotsManager.php:233
+#, php-format
+msgid "WordPress is in subdirectory %s (the WP robots_txt filter is inactive on ?robots=1, and RFC 9309 crawlers read domain-root /robots.txt). Copy the previewed block into your domain-root /robots.txt."
+msgstr ""
+
+#: src/Modules/RobotsManager.php:237
+msgid "Live /robots.txt does not contain TimelyGP Agent Friendly rules because a physical robots.txt file exists on disk."
+msgstr ""
+
+#: src/Modules/RobotsManager.php:239
+msgid "TimelyGP Agent Friendly marker block was not found in live /robots.txt (check Suggest mode, blog_public, or CDN cache)."
+msgstr ""
+
+#: src/Rest/AuditController.php:99
+msgid "Audit could not be completed."
+msgstr ""
+
+#: src/Rest/AuditController.php:130
+#: build/index.js:603
+msgid "Homepage"
+msgstr ""
+
+#. translators: %d: WordPress post ID.
+#: src/Rest/AuditController.php:166
+#, php-format
+msgid "(Untitled #%d)"
+msgstr ""
+
+#: src/Rest/FixController.php:147
+msgid "AI bot policy updated."
+msgstr ""
+
+#: src/Rest/FixController.php:165
+msgid "/llms.txt enabled and scheduled for background generation."
+msgstr ""
+
+#: src/Rest/FixController.php:177
+msgid "About, Contact, and Privacy pages already exist (check Drafts or Published pages)."
+msgstr ""
+
+#. translators: %d: number of created draft trust pages.
+#: src/Rest/FixController.php:180
+#, php-format
+msgid "Created %d draft page for review before publishing."
+msgid_plural "Created %d draft pages for review before publishing."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Rest/FixController.php:196
+msgid "Unknown fix action requested."
+msgstr ""
+
+#: src/Rest/FixController.php:201
+msgid "Unknown fix action."
+msgstr ""
+
+#: src/Rest/FixController.php:219
+msgid "Run a TimelyGP Agent Friendly audit first to generate tailored AI remediation prompts."
+msgstr ""
+
+#: src/Rest/RestPermissionTrait.php:28
+msgid "You do not have permission to manage TimelyGP Agent Friendly."
+msgstr ""
+
+#: src/Rest/RestPermissionTrait.php:51
+msgid "Invalid or missing REST security nonce."
+msgstr ""
+
+#: build/index.js:79
+#, javascript-format
+msgid "TimelyGP Agent Friendly checklist score: %d"
+msgstr ""
+
+#: build/index.js:81
+msgid "TimelyGP Agent Friendly checklist score: not scanned yet"
+msgstr ""
+
+#: build/index.js:84
+#, javascript-format
+msgid "Profile: %s"
+msgstr ""
+
+#: build/index.js:86
+msgid "Not Scanned"
+msgstr ""
+
+#: build/index.js:86
+msgid "TimelyGP Agent Friendly Checklist Score"
+msgstr ""
+
+#: build/index.js:88
+#, javascript-format
+msgid "(%d%% weight unmeasured)"
+msgstr ""
+
+#: build/index.js:90
+msgid "Run a local scan to evaluate your site against TimelyGP Agent Friendly's deterministic checklist."
+msgstr ""
+
+#: build/index.js:95
+#, javascript-format
+msgid "P0 Hard Cap 59 Active (%s):"
+msgstr ""
+
+#: build/index.js:97
+msgid "If AI assistants cannot access your page or content only appears after JavaScript runs, they cannot read your siteu2014so the score stays at or below 59 until resolved."
+msgstr ""
+
+#: build/index.js:100
+msgid "Cap status unknown:"
+msgstr ""
+
+#: build/index.js:102
+#, javascript-format
+msgid "Core access/SSR check (%s) could not be measured via local loopback."
+msgstr ""
+
+#: build/index.js:104
+msgid "Custom Policy:"
+msgstr ""
+
+#: build/index.js:113
+msgid "Scanning Homepageu2026"
+msgstr ""
+
+#: build/index.js:113
+msgid "Re-Scan Homepage Now"
+msgstr ""
+
+#: build/index.js:113
+msgid "Run First Local Scan"
+msgstr ""
+
+#: build/index.js:116
+msgid "Not applicable"
+msgstr ""
+
+#: build/index.js:116
+msgid "Not measured"
+msgstr ""
+
+#: build/index.js:118
+#, javascript-format
+msgid "%1$d/%2$d pts (%3$d/%4$d pass)"
+msgstr ""
+
+#: build/index.js:130
+msgid "Emerging (Unscored)"
+msgstr ""
+
+#: build/index.js:171
+msgid "Conflict Guard (Read-Only)"
+msgstr ""
+
+#: build/index.js:171
+msgid "TimelyGP Agent Friendly never disables or edits other plugins. Detected environment:"
+msgstr ""
+
+#: build/index.js:174
+msgid "Co-existence OK"
+msgstr ""
+
+#: build/index.js:174
+msgid "Manual Check Needed"
+msgstr ""
+
+#: build/index.js:194
+msgid "Safe Opt-In Controls & Quick Fixes"
+msgstr ""
+
+#: build/index.js:194
+msgid "All public outputs start turned OFF on fresh install until you explicitly enable and save them."
+msgstr ""
+
+#: build/index.js:208
+msgid "1. Site Scoring Profile"
+msgstr ""
+
+#: build/index.js:210
+#, javascript-format
+msgid "Active: %s"
+msgstr ""
+
+#: build/index.js:212
+msgid "Adjusts checklist weights for Blog/Publisher, SaaS/Service, or WooCommerce stores."
+msgstr ""
+
+#: build/index.js:215
+msgid "Site Type"
+msgstr ""
+
+#: build/index.js:225
+#, javascript-format
+msgid "Auto-detect (%s)"
+msgstr ""
+
+#: build/index.js:228
+msgid "Blog / Publisher / Content"
+msgstr ""
+
+#: build/index.js:229
+msgid "SaaS / Agency / Service Business"
+msgstr ""
+
+#: build/index.js:230
+msgid "WooCommerce Store"
+msgstr ""
+
+#: build/index.js:238
+msgid "Agents are expected to execute programmatic actions (enables MCP/CLI check AG-ACT-05)"
+msgstr ""
+
+#: build/index.js:241
+msgid "2. AI Bot Access Policy (robots.txt)"
+msgstr ""
+
+#: build/index.js:241
+#: build/index.js:300
+msgid "Stable · Free"
+msgstr ""
+
+#: build/index.js:241
+msgid "Copies your site existing User-agent: * Allow/Disallow rules into every named bot group (RFC 9309 safe). Emits nothing if WordPress indexing is discouraged."
+msgstr ""
+
+#: build/index.js:251
+#: build/index.js:310
+msgid "Enable"
+msgstr ""
+
+#: build/index.js:251
+msgid "Bot Policy Choice"
+msgstr ""
+
+#: build/index.js:259
+msgid "Select a policyu2026"
+msgstr ""
+
+#: build/index.js:260
+msgid "Open for AI (Allow live, search & training)"
+msgstr ""
+
+#: build/index.js:261
+msgid "Balanced Commerce (Allow live & search; block training u2014 business choice)"
+msgstr ""
+
+#: build/index.js:265
+msgid "Strict / Custom Bot Selection"
+msgstr ""
+
+#: build/index.js:266
+msgid "Delivery Mode"
+msgstr ""
+
+#: build/index.js:274
+msgid "Suggest / Copy Only (Does not alter live robots.txt)"
+msgstr ""
+
+#: build/index.js:275
+msgid "Active Filter (Append via WordPress robots_txt hook)"
+msgstr ""
+
+#: build/index.js:276
+msgid "Select Bots to Disallow (Unchecked bots inherit User-agent: * rules):"
+msgstr ""
+
+#: build/index.js:293
+msgid "Include aligned Content-Signal header/comment"
+msgstr ""
+
+#: build/index.js:293
+msgid "Preview robots.txt Output"
+msgstr ""
+
+#: build/index.js:300
+msgid "3. /llms.txt Site Summary Index"
+msgstr ""
+
+#: build/index.js:300
+msgid "Serves /llms.txt using a database-stored background cache (auto-purged on privacy, SEO noindex, or membership changes) only if another plugin or physical file does not already provide one. Filtered through PublicGate (logged-out user 0, fail-closed on supported membership/LMS plugins)."
+msgstr ""
+
+#: build/index.js:317
+msgid "Output <link rel=\"llms-txt\"> discovery tag in HTML <head>"
+msgstr ""
+
+#: build/index.js:317
+msgid "Preview /llms.txt Output"
+msgstr ""
+
+#: build/index.js:317
+msgid "4. Same-URL Accept: text/markdown Negotiation"
+msgstr ""
+
+#: build/index.js:317
+msgid "Permanently Disabled"
+msgstr ""
+
+#: build/index.js:317
+msgid "Serving Markdown on canonical HTML URLs risks poisoning page/CDN caches and showing raw Markdown to human visitors. On Cloudflare sites, use Cloudflare edge Markdown for Agents instead."
+msgstr ""
+
+#: build/index.js:327
+msgid "Clean Uninstall:"
+msgstr ""
+
+#: build/index.js:327
+msgid "Remove TimelyGP Agent Friendly audit history table and database options if the plugin is uninstalled (otherwise data is kept by default)."
+msgstr ""
+
+#: build/index.js:330
+msgid "Saving & Verifyingu2026"
+msgstr ""
+
+#: build/index.js:330
+msgid "Save Settings"
+msgstr ""
+
+#: build/index.js:367
+#: build/index.js:389
+msgid "PASS"
+msgstr ""
+
+#: build/index.js:370
+#: build/index.js:386
+msgid "FAIL"
+msgstr ""
+
+#: build/index.js:373
+#: build/index.js:392
+msgid "NOT MEASURED"
+msgstr ""
+
+#: build/index.js:375
+#: build/index.js:394
+msgid "NOT APPLICABLE"
+msgstr ""
+
+#: build/index.js:381
+#, javascript-format
+msgid "All (%d)"
+msgstr ""
+
+#: build/index.js:396
+msgid "Local Tier-1 Audit Scanner (No Page Quotas)"
+msgstr ""
+
+#: build/index.js:398
+#, javascript-format
+msgid "Select your homepage and any published pages, posts, or products on %s to scan deterministically."
+msgstr ""
+
+#: build/index.js:411
+msgid "Running Audit Loopu2026"
+msgstr ""
+
+#: build/index.js:413
+#, javascript-format
+msgid "Scan Selected (%d)"
+msgstr ""
+
+#: build/index.js:430
+msgid "Selectable site URLs"
+msgstr ""
+
+#: build/index.js:456
+msgid "Add another same-host URL:"
+msgstr ""
+
+#: build/index.js:467
+msgid "Add URL"
+msgstr ""
+
+#: build/index.js:481
+#, javascript-format
+msgid "Checklist Results for %s"
+msgstr ""
+
+#: build/index.js:485
+#, javascript-format
+msgid "Score: %1$s · %2$s · Scanned %3$s UTC"
+msgstr ""
+
+#: build/index.js:506
+msgid "P0 Cap 59"
+msgstr ""
+
+#: build/index.js:508
+#, javascript-format
+msgid "%1$s · %2$d pts"
+msgstr ""
+
+#: build/index.js:519
+msgid "Applyingu2026"
+msgstr ""
+
+#: build/index.js:519
+msgid "Enable Open Bot Policy"
+msgstr ""
+
+#: build/index.js:519
+msgid "Enable /llms.txt"
+msgstr ""
+
+#: build/index.js:519
+msgid "Create Draft Trust Pages"
+msgstr ""
+
+#: build/index.js:520
+msgid "Copy AI Fix Prompt"
+msgstr ""
+
+#: build/index.js:525
+#, javascript-format
+msgid "How to fix: %s"
+msgstr ""
+
+#: build/index.js:528
+msgid "Emerging Protocols (Informational · 0 Score Points)"
+msgstr ""
+
+#: build/index.js:528
+msgid "No audit snapshots recorded yet. Click Scan Selected above to run your first deterministic check."
+msgstr ""
+
+#: build/index.js:531
+msgid "Recent Audit Snapshots (Latest 20 Kept per URL)"
+msgstr ""
+
+#: build/index.js:531
+msgid "Target URL"
+msgstr ""
+
+#: build/index.js:531
+msgid "Scope"
+msgstr ""
+
+#: build/index.js:531
+msgid "Checklist Score"
+msgstr ""
+
+#: build/index.js:531
+msgid "Timestamp (UTC)"
+msgstr ""
+
+#: build/index.js:551
+msgid "Close modal"
+msgstr ""
+
+#: build/index.js:553
+msgid "Close"
+msgstr ""
+
+#: build/index.js:554
+msgid "Copied to Clipboard"
+msgstr ""
+
+#: build/index.js:554
+msgid "Copy Text"
+msgstr ""
+
+#: build/index.js:554
+msgid "Done"
+msgstr ""
+
+#: build/index.js:612
+msgid "Failed to load TimelyGP Agent Friendly state."
+msgstr ""
+
+#: build/index.js:624
+#, javascript-format
+msgid "Scanned %1$d URL(s). Ignored %2$d off-host URL(s)."
+msgstr ""
+
+#: build/index.js:641
+msgid "Audit scan failed."
+msgstr ""
+
+#: build/index.js:652
+msgid "Settings saved."
+msgstr ""
+
+#: build/index.js:656
+msgid "Could not save settings."
+msgstr ""
+
+#: build/index.js:663
+msgid "Preview: robots.txt Output (RFC 9309)"
+msgstr ""
+
+#: build/index.js:663
+msgid "Preview: /llms.txt Output"
+msgstr ""
+
+#: build/index.js:665
+msgid "(Empty output u2014 select a policy or ensure public posts exist.)"
+msgstr ""
+
+#: build/index.js:670
+msgid "Preview request failed."
+msgstr ""
+
+#: build/index.js:688
+msgid "Fix action failed."
+msgstr ""
+
+#: build/index.js:697
+#, javascript-format
+msgid "AI Fix Prompt (%s)"
+msgstr ""
+
+#: build/index.js:699
+msgid "AI Fix Prompt (All Failed Checks)"
+msgstr ""
+
+#: build/index.js:700
+msgid "Site evidence is enclosed in UNTRUSTED SITE EVIDENCE blocks (<=300 chars). Safe to paste into Claude Code or Cursor."
+msgstr ""
+
+#: build/index.js:709
+msgid "Could not generate AI fix prompt."
+msgstr ""
+
+#: build/index.js:715
+#, javascript-format
+msgid "AI Crawl, Schema & llms.txt Audit · by Timely Growth Partner · v%s"
+msgstr ""
+
+#: build/index.js:717
+msgid "TimelyGP Agent Friendly Sections"
+msgstr ""
+
+#: build/index.js:733
+msgid "Loading TimelyGP Agent Friendly configurationu2026"
+msgstr ""
+
+#: build/index.js:200
+#, javascript-format
+msgid "Copy AI Fix Prompt (%d failed check)"
+msgid_plural "Copy AI Fix Prompt (%d failed checks)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:418
+#, javascript-format
+msgid "Copy Prompt for %d Failed Check"
+msgid_plural "Copy Prompt for All %d Failed Checks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:629
+#, javascript-format
+msgid "Completed deterministic audit across %d URL."
+msgid_plural "Completed deterministic audit across %d URLs."
+msgstr[0] ""
+msgstr[1] ""
